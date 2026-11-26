@@ -1,4 +1,14 @@
+analyzer:
+  exclude:
+    - build/**
 include: package:flutter_lints/flutter.yaml
 
+linter:
+  rules:
+    - public_member_api_docs
+    - prefer_single_quotes
+    - always_declare_return_types
+    - unawaited_futures
+
 # Additional information about this file can be found at
-# https://dart.dev/guides/language/analysis-options
+# https://dart.dev/tools/analysis

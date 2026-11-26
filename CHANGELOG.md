@@ -1,3 +1,7 @@
+## 2.0.1 - Documentation
+
+- Complete README rewrite with examples and API reference.
+
 ## 2.0.0
 
 **Breaking changes** (see "Migrating from 1.x" in the README):

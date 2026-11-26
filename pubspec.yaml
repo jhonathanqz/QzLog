@@ -2,7 +2,7 @@ name: qz_log
 description: >-
   Record logs with levels and tags in a local SQLite database, query and
   filter them, apply retention rules and export them to TXT, CSV or JSON files.
-version: 2.0.0
+version: 2.0.1
 homepage: https://github.com/jhonathanqz/QzLog
 repository: https://github.com/jhonathanqz/QzLog
 issue_tracker: https://github.com/jhonathanqz/QzLog/issues
